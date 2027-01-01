@@ -39,6 +39,9 @@ Hosted on **GitHub Pages** from the `main` branch of
 [ozotea/ozotea-website](https://github.com/ozotea/ozotea-website), served at
 **https://ozotea.com** (`www.ozotea.com` redirects there).
 
+**If you changed anything in `css/` or `js/`:** also bump the `?v=` number on those links in
+every HTML page, or returning visitors keep seeing their cached copy.
+
 **To publish a change:** commit and push to `main`. GitHub Pages redeploys
 automatically, usually within a minute. Check progress under the repo's
 **Actions** tab ("pages build and deployment").
