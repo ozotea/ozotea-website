@@ -622,79 +622,6 @@ body.modal-open { overflow: hidden; }
 .work-panel__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 
 /* =========================================================
-   ToDo screens (the app's own dark theme)
-   ========================================================= */
-.td__screen { background: #09090b; color: #f1f2ec; }
-.phone__screen.td__screen { gap: 9px; }
-
-.td__head { display: flex; align-items: center; gap: 8px; }
-.td__logo { display: grid; line-height: 0.9; font-size: 9px; font-weight: 800; letter-spacing: -0.02em; }
-.td__logo b:first-child { color: #22d3ee; }
-.td__logo b:last-child { color: #a78bfa; }
-.td__head small { display: block; font-size: 8px; color: #8b8d85; }
-.td__head div b { font-size: 12px; }
-.td__bell { margin-left: auto; width: 22px; height: 22px; border-radius: 50%; background: #1c1d20; }
-
-.td__tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-.td__tile { height: 76px; border-radius: 14px; padding: 8px 10px; display: flex; flex-direction: column; justify-content: space-between; }
-.td__tile small { font-size: 7.5px; color: #d6d8cf; }
-.td__tile b { font-size: 30px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; align-self: flex-end; }
-.td__tile--today { background: linear-gradient(145deg, #3d4a14, #262d10); }
-.td__tile--today b { color: #c6f432; }
-.td__tile--over { background: linear-gradient(145deg, #4a2a1d, #2e1a13); }
-.td__tile--over b { color: #fb923c; }
-.td__tile--all { background: linear-gradient(145deg, #173a38, #0f2524); }
-.td__tile--all b { color: #5eead4; align-self: flex-start; }
-.td__tile--done { background: linear-gradient(145deg, #34295a, #221b3b); flex-direction: column-reverse; }
-.td__tile--done b { color: #a78bfa; }
-
-.td__label { font-size: 12px; font-weight: 600; }
-.td__task { display: flex; align-items: center; gap: 8px; padding: 9px 10px; border-radius: 12px; background: #151619; }
-.td__task > i { width: 5px; height: 5px; border-radius: 50%; background: #fb923c; flex: none; }
-.td__task div { flex: 1; min-width: 0; }
-.td__task b { display: block; font-size: 10px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.td__task b em { font-style: normal; font-size: 7.5px; color: #c6f432; }
-.td__task small { font-size: 8px; color: #8b8d85; }
-.td__task.is-done b { text-decoration: line-through; text-decoration-color: #8b8d85; }
-.td__task.is-live > i { background: #2dd4bf; }
-.td__check {
-  width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; flex: none;
-  font-size: 9px; font-weight: 700; color: #09090b; background: #c6f432;
-}
-.td__check--orange { background: #fb923c; }
-.td__ring { display: flex; flex-direction: column; align-items: center; font-size: 7px; color: #c6f432; }
-.td__ring svg { width: 18px; height: 18px; }
-
-.td__title { font-size: 15px; font-weight: 600; letter-spacing: -0.02em; }
-.td__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
-.td__stats div { padding: 8px; border-radius: 12px; background: #151619; }
-.td__stats i { display: block; width: 5px; height: 5px; border-radius: 50%; margin-bottom: 4px; }
-.td__stats b { display: block; font-size: 15px; letter-spacing: -0.02em; }
-.td__stats small { font-size: 7.5px; color: #8b8d85; }
-.td__card { margin: 0; padding: 10px; border-radius: 14px; background: #151619; }
-.td__card > small { display: block; margin-top: 6px; font-size: 7.5px; color: #8b8d85; }
-.td__key { display: flex; gap: 10px; font-size: 7.5px; color: #8b8d85; margin-bottom: 6px; }
-.td__key span::before { content: "● "; color: #3a3c36; }
-.td__key span.on::before { color: #c6f432; }
-.td__bars { display: flex; gap: 8px; height: 86px; }
-.td__bars div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; background: linear-gradient(#1f2023, #1f2023) center / 4px calc(100% - 12px) no-repeat; background-position: center top; }
-.td__bars i { width: 4px; border-radius: 4px; background: #3a3c36; }
-.td__bars i.on { background: #c6f432; box-shadow: 0 0 8px #c6f432; }
-.td__bars span { font-size: 7px; color: #8b8d85; }
-.td__cats { display: grid; gap: 9px; }
-.td__cats div { display: flex; justify-content: space-between; font-size: 9px; margin-bottom: 4px; }
-.td__cats div span:last-child { color: #8b8d85; }
-.td__cats i { display: block; height: 4px; border-radius: 4px; background: linear-gradient(var(--c), var(--c)) left / var(--w) 100% no-repeat, #1f2023; }
-
-.td__nav { margin-top: auto; display: flex; justify-content: space-around; align-items: center; padding: 8px 6px 0; }
-.td__nav i { width: 16px; height: 4px; border-radius: 4px; background: #2a2b2e; }
-.td__nav i.on { background: #c6f432; }
-.td__nav b {
-  width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; margin-top: -8px;
-  font-size: 18px; font-weight: 400; color: #09090b; background: #c6f432; box-shadow: 0 0 18px -2px #c6f432;
-}
-
-/* =========================================================
    dSpree screens (dark theme)
    ========================================================= */
 .ds__screen { background: #121214; color: #f2f2f3; }
@@ -954,76 +881,6 @@ body.modal-open { overflow: hidden; }
 }
 
 /* =========================================================
-   Day Leaf screen (the app's own warm paper theme)
-   ========================================================= */
-.dl__screen { background: linear-gradient(180deg, #fbf6ea, #f7f3ec 60%); color: #1f2433; text-align: center; }
-.phone__screen.dl__screen { gap: 10px; padding-top: 40px; }
-.dl__screen::before { background: #000; }
-.dl__screen > * { flex-shrink: 0; }
-.dl__logo { width: 40px; height: 34px; margin: 0 auto; }
-.dl__greet b { display: block; font-family: "Iowan Old Style", Georgia, "Times New Roman", serif; font-size: 15px; }
-.dl__greet em { font-family: "Iowan Old Style", Georgia, serif; font-size: 11px; font-weight: 600; color: #5d6b82; }
-.dl__mood { padding: 10px 8px; border-radius: 14px; background: #fff; box-shadow: 0 6px 16px -10px rgba(120,90,20,0.35); }
-.dl__mood > b { display: block; font-size: 10.5px; margin-bottom: 8px; }
-.dl__mood > div { display: flex; justify-content: space-around; }
-.dl__mood span { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 7.5px; color: #6b7280; }
-.dl__mood svg { width: 22px; height: 22px; }
-.dl__mood span.on svg { filter: drop-shadow(0 0 0 #d4a017); outline: 2px solid #d4a017; outline-offset: 1px; border-radius: 50%; }
-.dl__mood span.on { color: #b8860b; font-weight: 600; }
-.dl__reflect i { display: block; font-style: normal; color: #d4a017; font-size: 13px; }
-.dl__reflect b { display: block; font-family: "Iowan Old Style", Georgia, serif; font-size: 12.5px; margin: 2px 0 4px; }
-.dl__reflect p { font-family: "Iowan Old Style", Georgia, serif; font-size: 9.5px; line-height: 1.5; color: #5d6b82; padding: 0 6px; }
-.dl__cta { align-self: center; padding: 8px 18px; border-radius: 999px; font-size: 10.5px; font-weight: 600; color: #fff; background: #d4a017; box-shadow: 0 8px 18px -8px #d4a017; }
-.dl__streak { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 12px; background: #fff; text-align: left; }
-.dl__streak i { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #f6efdc; flex: none; }
-.dl__streak svg { width: 13px; height: 13px; }
-.dl__streak b { display: block; font-size: 11px; }
-.dl__streak small { font-size: 8px; color: #6b7280; }
-.dl__nav { margin-top: auto; display: flex; justify-content: space-around; padding: 7px 2px 0; border-top: 1px solid #ece4d3; }
-.dl__nav span { font-size: 7.5px; color: #6b7280; padding: 3px 6px; border-radius: 999px; }
-.dl__nav span.on { color: #b8860b; background: #f6ecd2; font-weight: 600; }
-
-/* =========================================================
-   Every Log screen (the app's own white/teal theme)
-   ========================================================= */
-.el__screen { background: #fbfdfc; color: #17302c; }
-.phone__screen.el__screen { gap: 8px; }
-.el__screen > * { flex-shrink: 0; }
-.el__head b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
-.el__head span { font-size: 9px; color: #5b6f6b; }
-.el__tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-.el__tile { position: relative; height: 60px; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
-.el__tile::after { content: ""; position: absolute; width: 50px; height: 50px; border-radius: 50%; right: -14px; bottom: -18px; background: rgba(255,255,255,0.45); }
-.el__tile b { font-size: 26px; font-weight: 500; line-height: 1; color: #16211f; }
-.el__tile span { font-size: 8px; margin-top: 4px; position: relative; z-index: 1; }
-.el__tile--mint { background: #dff3ee; } .el__tile--mint span { color: #0f766e; }
-.el__tile--sand { background: #fdf0d5; } .el__tile--sand span { color: #b45309; }
-.el__tile--rose { background: #fbe1df; } .el__tile--rose span { color: #c2261d; }
-.el__tile--lilac { background: #e7e7fb; } .el__tile--lilac span { color: #4338ca; }
-.el__label { display: flex; justify-content: space-between; align-items: baseline; }
-.el__label b { font-size: 12px; font-weight: 600; }
-.el__label em { font-style: normal; font-size: 9px; font-weight: 600; color: #0f766e; }
-.el__list { border: 1px solid #e3ecea; border-radius: 14px; background: #fff; overflow: hidden; }
-.el__list li { display: flex; align-items: center; gap: 9px; padding: 6px 10px; }
-.el__list li + li { border-top: 1px solid #edf2f1; }
-.el__ic { width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; flex: none; }
-.el__ic svg { width: 13px; height: 13px; }
-.el__ic--car { background: #e7e7fb; color: #4338ca; }
-.el__ic--gas { background: #fdebd8; color: #e25c1c; }
-.el__ic--auto { background: #dff3ee; color: #0f766e; }
-.el__list div { flex: 1; min-width: 0; }
-.el__list b { display: block; font-size: 10.5px; font-weight: 500; }
-.el__list small { font-size: 8px; color: #6b7c79; }
-.el__list em { font-style: normal; color: #9aa9a6; font-size: 13px; }
-.el__fab {
-  align-self: flex-end; margin-top: -4px; padding: 8px 14px; border-radius: 999px; font-size: 10px; font-weight: 600;
-  color: #fff; background: #0f766e; box-shadow: 0 8px 18px -8px #0f766e;
-}
-.el__nav { margin-top: auto; display: flex; justify-content: space-around; padding-top: 7px; border-top: 1px solid #edf2f1; }
-.el__nav span { font-size: 7.5px; color: #6b7c79; padding: 3px 7px; border-radius: 999px; }
-.el__nav span.on { color: #0f766e; background: #dff3ee; font-weight: 600; }
-
-/* =========================================================
    Legal pages (privacy.html, terms.html)
    ========================================================= */
 .legal { position: relative; padding: 140px 0 100px; }
@@ -1104,26 +961,8 @@ body.modal-open { overflow: hidden; }
 .phone__scroll > * { flex-shrink: 0; }
 .phone__screen:has(> .phone__scroll) { overflow: hidden; }
 .phone__screen:has(> .phone__scroll) > [class$="__nav"], .phone__screen:has(> .phone__scroll) > .ps__tabbar { flex-shrink: 0; margin-top: 0; }
-.el__fab { position: absolute; right: 14px; bottom: 44px; z-index: 2; margin: 0; }
 
-/* ToDo extras */
-.td__open { width: 15px; height: 15px; border-radius: 50%; border: 1.5px solid #5b5e55; flex: none; }
-.td__streak b { display: block; font-size: 18px; color: #c6f432; letter-spacing: -0.02em; }
-.td__streak small { font-size: 8px; color: #8b8d85; }
 
-/* Day Leaf extras */
-.dl__rewind { padding: 11px; border-radius: 14px; text-align: left; color: #3a2e12; background: linear-gradient(145deg, #f6e7bf, #f1dca3); }
-.dl__rewind small { font-size: 7px; letter-spacing: 0.08em; color: #8a6a14; }
-.dl__rewind b { display: block; font-family: "Iowan Old Style", Georgia, serif; font-size: 11.5px; margin: 3px 0; }
-.dl__rewind p { font-family: "Iowan Old Style", Georgia, serif; font-style: italic; font-size: 9px; line-height: 1.45; }
-.dl__section { text-align: left; font-family: "Iowan Old Style", Georgia, serif; font-size: 12px; font-weight: 700; }
-.dl__entry { display: flex; align-items: center; gap: 9px; padding: 9px; border-radius: 12px; background: #fff; text-align: left; }
-.dl__entry > span { width: 30px; flex: none; display: flex; flex-direction: column; align-items: center; font-size: 13px; font-weight: 700; color: #b8860b; line-height: 1; }
-.dl__entry > span small { font-size: 6.5px; letter-spacing: 0.08em; color: #8a7a55; margin-top: 2px; }
-.dl__entry div { flex: 1; min-width: 0; }
-.dl__entry b { display: block; font-family: "Iowan Old Style", Georgia, serif; font-size: 10.5px; }
-.dl__entry p { font-size: 8px; color: #6b7280; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.dl__entry em { font-style: normal; font-size: 7.5px; font-weight: 600; color: #b8860b; background: #f6ecd2; padding: 2px 6px; border-radius: 999px; }
 
 /* Cookie notice (js/consent.js) */
 .consent {

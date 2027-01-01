@@ -38,8 +38,8 @@ window.OZ_DATA = {
       ],
       logo: "assets/expensio/mark.png",
       screens: [
-        { src: "assets/expensio/home.webp", w: 720, h: 1597, alt: "Expensio home screen with net worth, income, expenses and bank accounts" },
-        { src: "assets/expensio/insights.webp", w: 720, h: 1597, alt: "Expensio insights screen with monthly spending" },
+        { src: "assets/expensio/home-dark.webp", w: 720, h: 1616, alt: "Expensio home screen in dark theme with net worth, income, expenses and accounts" },
+        { src: "assets/expensio/cards-dark.webp", w: 720, h: 1616, alt: "Expensio cards screen in dark theme with unbilled spend and credit limit" },
       ],
       color: "#2563eb",
       color2: "#10b981",
@@ -74,8 +74,8 @@ window.OZ_DATA = {
       ],
       logo: "assets/wellchapter/icon.png",
       screens: [
-        { src: "assets/wellchapter/home.webp", w: 720, h: 1597, alt: "WellChapter home screen with today’s medicine schedule" },
-        { src: "assets/wellchapter/medicines.webp", w: 720, h: 1597, alt: "WellChapter medicines screen with stock and refill alerts" },
+        { src: "assets/wellchapter/home-dark.webp", w: 720, h: 1616, alt: "WellChapter home screen in dark theme with today’s doses and next visit" },
+        { src: "assets/wellchapter/medicines-dark.webp", w: 720, h: 1616, alt: "WellChapter medicines screen in dark theme with stock and refill dates" },
       ],
       color: "#14b8a6",
       color2: "#0f766e",
@@ -109,8 +109,8 @@ window.OZ_DATA = {
       ],
       logo: "assets/doinvoices/icon.png",
       screens: [
-        { src: "assets/doinvoices/invoice.webp", w: 605, h: 1320, alt: "DoInvoices invoice detail screen showing an invoice paid in full" },
-        { src: "assets/doinvoices/home.webp", w: 632, h: 1364, alt: "DoInvoices home screen with collected revenue and recent invoices" },
+        { src: "assets/doinvoices/home-dark.webp", w: 720, h: 1616, alt: "DoInvoices home screen in dark theme with the amount owed and recent invoices" },
+        { src: "assets/doinvoices/invoice-dark.webp", w: 720, h: 1616, alt: "DoInvoices invoice detail screen in dark theme with payment status" },
       ],
       color: "#4da8f5",
       color2: "#3730a3",
@@ -143,11 +143,11 @@ window.OZ_DATA = {
       ],
       logo: "assets/sportclocky/icon.png",
       screens: [
-        { src: "assets/sportclocky/interval.webp", w: 582, h: 1246, alt: "Sport Clocky interval workout in its exercise phase" },
-        { src: "assets/sportclocky/timer.webp", w: 582, h: 1228, alt: "Sport Clocky countdown timer set to five minutes" },
+        { src: "assets/sportclocky/interval-dark.webp", w: 720, h: 1616, alt: "Sport Clocky interval workout in progress, in its dark theme" },
+        { src: "assets/sportclocky/timer-dark.webp", w: 720, h: 1616, alt: "Sport Clocky countdown timer set to five minutes, in its dark theme" },
       ],
-      color: "#22a7f0",
-      color2: "#a21caf",
+      color: "#22d3ee",
+      color2: "#0891b2",
     },
     {
       id: "spendly",
@@ -175,8 +175,8 @@ window.OZ_DATA = {
       ],
       logo: "assets/spendly/icon.png",
       screens: [
-        { src: "assets/spendly/home.webp", w: 720, h: 1312, alt: "Spendly home screen with a live trip and upcoming events" },
-        { src: "assets/spendly/trip.webp", w: 720, h: 1312, alt: "Spendly trip overview with budget used and next plans" },
+        { src: "assets/spendly/home-dark.webp", w: 720, h: 1616, alt: "Spendly home screen in dark theme with a live trip and upcoming events" },
+        { src: "assets/spendly/trip-dark.webp", w: 720, h: 1616, alt: "Spendly trip overview in dark theme with budget used and next plans" },
       ],
       color: "#b83280",
       color2: "#6b1d5c",
@@ -209,7 +209,10 @@ window.OZ_DATA = {
         { label: "Get it on Google Play", url: "https://play.google.com/store/apps/details?id=com.ozoteaapps.todo" },
       ],
       logo: "assets/todo/icon.png",
-      mockup: "todo",
+      screens: [
+        { src: "assets/todo/home-dark.webp", w: 720, h: 1616, alt: "ToDo home screen in dark theme with today’s tasks and totals" },
+        { src: "assets/todo/analytics-dark.webp", w: 720, h: 1616, alt: "ToDo analytics screen in dark theme with weekly completion" },
+      ],
       color: "#c6f432",
       color2: "#8b5cf6",
     },
@@ -290,11 +293,11 @@ window.OZ_DATA = {
   //   eta: "Q1 2027",             // expected launch
   //   client: "Client name",      // optional; leave out for confidential work
   // }
-  // Optional extras: highlights (list), stack (chips), mockup (key in mockups.js).
+  // Optional extras: highlights (list), stack (chips), screens (real screenshots) or mockup (key in mockups.js).
   upcoming: [
     {
-      id: "dayleaf",
-      name: "Day Leaf",
+      id: "dayfold",
+      name: "Dayfold",
       color: "#d4a017",
       color2: "#f3d98b",
       category: "Lifestyle · Journal & diary",
@@ -304,14 +307,16 @@ window.OZ_DATA = {
       status: "In development",
       progress: 75,
       highlights: [
-        "Mood check-in, a 1–10 energy slider and a distraction-free writing page",
+        "Daily mood check-in with feelings, and a distraction-free writing page",
         "Optional reflections: what made me happy, what challenged me today",
-        "Memory Rewind shows what you wrote 1, 2 and 3 years ago today",
+        "“On this day” brings back what you wrote in past years",
         "Insights with mood charts, writing streaks and top topics",
         "PIN and fingerprint lock, bedtime reminder and optional Google Drive backup",
       ],
       stack: ["Kotlin", "Jetpack Compose", "Room", "Hilt", "WorkManager", "Swift", "SwiftUI"],
-      mockup: "dayleaf",
+      screens: [
+        { src: "assets/dayfold/home-dark.webp", w: 720, h: 1616, alt: "Dayfold home screen in dark theme with writing streak and mood this week" },
+      ],
     },
     {
       id: "everylog",
@@ -332,7 +337,9 @@ window.OZ_DATA = {
         "Automations that remember routine things, and manual backup & restore",
       ],
       stack: ["Kotlin", "Jetpack Compose", "Material 3", "Hilt", "Room", "WorkManager", "DataStore"],
-      mockup: "everylog",
+      screens: [
+        { src: "assets/everylog/home-dark.webp", w: 720, h: 1616, alt: "Every Log home screen in dark theme with items due this week" },
+      ],
     },
   ],
 
