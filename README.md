@@ -23,8 +23,8 @@ assets/           Favicon and future images
 Edit `js/data.js` — no HTML changes needed.
 
 - **Add a project:** copy an object in `projects`. `color`/`color2` set the gradient;
-  `screen` drives the phone mockup. To use real screenshots later, replace the
-  `phoneHTML()` output in `main.js` with an `<img>` inside `.phone`.
+  `screens` lists two real screenshots (`src`, `w`, `h`, `alt`): the first shows in the
+  panel, both show in the case study. Without it, `mockup` names a hand-built screen in `js/mockups.js`.
 - **Brand colours:** change `--accent` / `--accent-2` in `:root` in `styles.css`.
 
 ## Still to do

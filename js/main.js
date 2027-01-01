@@ -11,7 +11,14 @@
   // `alt` produces a second screen layout for the detail modal.
   const mockupFor = (p) => p.mockup && window.OZ_MOCKUPS && window.OZ_MOCKUPS[p.mockup];
 
+  // Real screenshots win over hand-built mockups.
+  const shotHTML = (p, s) => `
+      <div class="phone phone--shot" style="--c1:${p.color};--c2:${p.color2};--ar:${s.w}/${s.h}">
+        <div class="phone__screen"><img src="${esc(s.src)}" alt="${esc(s.alt)}" width="${s.w}" height="${s.h}" draggable="false" /></div>
+      </div>`;
+
   function phoneHTML(p, alt = false) {
+    if (p.screens) return shotHTML(p, p.screens[alt ? 1 : 0]);
     const m = mockupFor(p);
     if (m) return m.phone(alt);
     const s = p.screen;
@@ -40,7 +47,7 @@
   // Make a phone screen scroll like a real app: everything except the
   // bottom tab bar / floating button moves into a scrollable area.
   function makeScrollable(root) {
-    $$(".phone__screen", root).forEach((screen) => {
+    $$(".phone:not(.phone--shot) > .phone__screen", root).forEach((screen) => {
       if ($(":scope > .phone__scroll", screen)) return;
       const fixed = (el) => /(__nav|__fab|__tabbar)\b/.test(el.className);
       const scroll = document.createElement("div");
@@ -189,7 +196,7 @@
       ${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
     </div>`;
   const platformsHTML = (p) =>
-    `<dt>${p.comingSoon ? "Live on" : "Platforms"}</dt><dd>${chips(p.platforms, "chip--platform")}</dd>` +
+    (p.platforms.length ? `<dt>${p.comingSoon ? "Live on" : "Platforms"}</dt><dd>${chips(p.platforms, "chip--platform")}</dd>` : "") +
     (p.comingSoon ? `<dt>Coming soon</dt><dd>${soonChips(p.comingSoon)}</dd>` : "");
   const linksHTML = (p) =>
     (p.links || [])
@@ -239,8 +246,7 @@
             <ul class="feature-list">${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
           </div>
           <div>
-            <h4>${p.comingSoon ? "Live on" : "Platforms"}</h4>
-            <div class="chip-row">${chips(p.platforms, "chip--platform")}</div>
+            ${p.platforms.length ? `<h4>${p.comingSoon ? "Live on" : "Platforms"}</h4><div class="chip-row">${chips(p.platforms, "chip--platform")}</div>` : ""}
             ${p.comingSoon ? `<h4>Coming soon</h4><div class="chip-row">${soonChips(p.comingSoon)}</div>` : ""}
             <h4>Tech stack</h4>
             <div class="chip-row">${chips(p.stack)}</div>
